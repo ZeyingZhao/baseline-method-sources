@@ -1,0 +1,5 @@
+No,Method,Program entry,Interface type,Open-source source,Role
+1,AK-MCS,run_case1_all_methods.m -> otak.AK_MCSAlgorithm,MATLAB Python interface,https://github.com/m-balesdent/otak,Standard active Kriging baseline
+2,AK-SS,run_case1_all_methods.m -> otak.AK_SSAlgorithm,MATLAB Python interface,https://github.com/m-balesdent/otak,Active Kriging and subset simulation comparator
+3,PAK-Bn,run_case1_all_methods.m -> PAK-Bn source functions,MATLAB open-source adapter,https://github.com/Jungh0Kim/PAK-Bn,Recent probability-adaptive Kriging comparator
+4,HHs-AK-PSO,run_case1_all_methods.m -> KrigingPSO(...),MATLAB open-source adapter,https://github.com/johnthedy/KrigingPSO,Recent Kriging and PSO comparator
